@@ -1,0 +1,7 @@
+pandas
+tk
+ttkbootstrap
+pandas
+matplotlib
+Pillow
+numpyrequests
